@@ -1,0 +1,255 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+.header {
+  background-image: url(images/desktop/image-header.jpg);
+  height: 90vh;
+  min-height: 659px;
+  background-size: cover;
+  background-position: center bottom;
+  justify-content: space-between;
+}
+#menuBtn {
+  color: white;
+  font-size: 25px;
+  display: none;
+}
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.menu h1 {
+  color: white;
+  font-family: "Poppins" sans-serif;
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 15px;
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 300;
+}
+
+.nav button {
+  width: 80px;
+  height: 35px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 300px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.arr {
+  justify-content: center;
+  text-align: center;
+}
+
+.arr h1 {
+  margin-top: 60px;
+  color: white;
+  font-family: "Fraunces", sans-serif;
+  font-weight: bolder;
+  letter-spacing: 5px;
+}
+
+.arr img {
+  margin-top: 40px;
+}
+
+/* 2nd class dim menu start ***** */
+.transform {
+  display: flex;
+  position: sticky;
+}
+
+.transform img {
+  width: 50%;
+}
+
+.dim {
+  width: 50%;
+  height: auto;
+  background-color: rgb(251, 252, 252);
+  justify-content: center;
+  align-items: center;
+  padding: 10%;
+}
+
+.dim h1 {
+  margin-bottom: 40px;
+  font-size: 35px;
+  font-family: "Fraunces", sans-serif;
+}
+
+.dim p {
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: rgb(86, 85, 85);
+}
+
+.dim a {
+  text-decoration: none;
+}
+
+.dim a strong {
+  color: black;
+  text-decoration: underline rgb(251, 228, 20) 5px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: "Barlow", sans-serif;
+}
+
+/****** 2nd class dim menu end *******/
+
+/********* 4rth class start ********/
+.bg {
+  display: flex;
+  object-fit: cover;
+  height: 600px;
+}
+
+.left1 {
+  background-image: url(images/desktop/image-graphic-design.jpg);
+  width: 50%;
+}
+
+.right1 {
+  background-image: url(images/desktop/image-photography.jpg);
+  width: 50%;
+}
+
+.left1 h1 {
+  justify-content: center;
+  text-align: center;
+  margin-top: 60%;
+  color: rgb(3, 56, 39);
+  font-family: "Fraunces", sans-serif;
+}
+
+.left1 p {
+  margin-top: 20px;
+  color: rgb(1, 98, 66);
+  text-align: center;
+  font-family: "Barlow", sans-serif;
+}
+
+.right1 h1 {
+  justify-content: center;
+  text-align: center;
+  margin-top: 60%;
+  color: rgb(3, 56, 39);
+  font-family: "Fraunces", sans-serif;
+}
+
+.right1 p {
+  margin-top: 20px;
+  color: rgb(1, 98, 66);
+  text-align: center;
+  font-family: "Barlow", sans-serif;
+}
+
+/* 4rth class end *******/
+
+/* testimonial section start *****/
+.testimonial h3 {
+  justify-content: center;
+  text-align: center;
+  margin-top: 10%;
+  font-family: "Fraunces", sans-serif;
+  letter-spacing: 3px;
+  color: grey;
+}
+
+.client {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 50px;
+  margin-top: 70px;
+}
+
+.client img {
+  border-radius: 50%;
+}
+
+.client .p1 {
+  font-size: 13px;
+  margin-top: 12%;
+  font-weight: 600;
+  color: rgb(109, 109, 109);
+}
+
+.client h4 {
+  margin-top: 17%;
+  font-weight: 800;
+  font-family: "Fraunces", sans-serif;
+}
+
+.client .p2 {
+  font-size: 12px;
+  margin-top: 15px;
+  margin-bottom: 70px;
+  font-weight: 500;
+  color: grey;
+}
+
+/* testimonial section end ******/
+.flexbox {
+  display: flex;
+  object-fit: cover;
+  margin-top: 50px;
+  width: 80%;
+  height: 500px;
+  padding: auto;
+  position: sticky;
+}
+
+.flexbox img {
+  width: 1200px;
+  height: 470px;
+}
+
+.last {
+  background-color: rgb(117, 170, 152);
+  position: sticky;
+  transform: translateY(-30px);
+  height: 400px;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 0%;
+}
+
+.lastMenu {
+  margin-top: 50px;
+}
+
+.lastMenu a {
+  text-decoration: none;
+  margin: 8px;
+  color: rgb(18, 97, 71);
+}
+
+.last h2 {
+  padding-top: 50px;
+  color: rgb(5, 63, 44);
+  font-weight: 800;
+}
+
+.social {
+  margin-top: 25px;
+  padding: 10px;
+}
+
+.social img {
+  margin: 10px;
+}
